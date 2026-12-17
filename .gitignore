@@ -1,0 +1,12 @@
+# Personal notes (not part of the public project)
+GUIDE.md
+TrustScan_Guide.pdf
+
+# Training outputs: big files stay out of git.
+# The app model (app/assets/trustscan.tflite, 1.9 MB) and docs/ figures are committed.
+results/
+outputs/
+*.keras
+*.h5
+
+.DS_Store

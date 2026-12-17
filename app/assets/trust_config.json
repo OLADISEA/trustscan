@@ -1,0 +1,11 @@
+{
+  "input_size": 224,
+  "class_names": [
+    "Normal",
+    "Pneumonia"
+  ],
+  "temperature": 1.0,
+  "threshold": 0.6406549215316772,
+  "input": "float32 [1, SIZE, SIZE, 3], pixels 0-255, greyscale copied to 3 channels",
+  "outputs": "probs [1, 2] (already calibrated); cam [1, h, w, 2] (heatmap per class)"
+}
